@@ -1,0 +1,5 @@
+Inference notes:
+- Place a trained model at models/image_model.pth (use models/train_image.py to train).
+- For fast testing without training: the inference code will fall back to a pretrained backbone with random classifier weights,
+  so predictions will be essentially random. Train on your dataset for meaningful results.
+- For video, ensure ffmpeg/opencv supports your mp4 codec.
